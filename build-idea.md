@@ -857,7 +857,7 @@ Ziel: in 10 Minuten vom docker run zur Demo
 
 A) Ein Docker-Compose, ein Kommando
 
-curl -fsSL https://get.agent2allow.dev | bash
+curl -fsSL https://raw.githubusercontent.com/agent2allow/agent2allow/main/scripts/install.sh | bash
 
 Ergebnis:
 
@@ -1211,7 +1211,7 @@ Audit log
 
 Quickstart:
 
-curl -fsSL https://get.agent2allow.dev | bash
+curl -fsSL https://raw.githubusercontent.com/agent2allow/agent2allow/main/scripts/install.sh | bash
 
 Minimal SDK snippet (Node + Python)
 
