@@ -8,9 +8,10 @@ We currently support:
 ## Responsible Disclosure
 Please do not report vulnerabilities in public issues.
 
-Send reports to: `security@agent2allow.com`
+Open an issue that only asks for a private contact, without any details about the vulnerability.
+A maintainer will then agree on a private channel with you.
 
-Include:
+In the private report, include:
 - vulnerability description
 - affected components and versions
 - reproduction steps or proof of concept

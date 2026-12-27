@@ -26,7 +26,6 @@ fail() {
 mkdir -p "$WORK_DIR/installer-site"
 cp "$SCRIPT_DIR/install.sh" "$WORK_DIR/installer-site/install.sh"
 cp "$SCRIPT_DIR/installer-page.html" "$WORK_DIR/installer-site/index.html"
-echo "get.agent2allow.com" > "$WORK_DIR/installer-site/CNAME"
 
 cat > "$WORK_DIR/serve.py" <<'PY'
 import http.server
